@@ -1,6 +1,6 @@
 # LINDA-LABS-INC
 14 · Gorakhpur · AI × Bio × Business · BSc Zoology → IIM Lucknow
-# Unmukti Tiwari
+# Unmukt Tiwari
 
 > BSc Hons Zoology (BHU) · Future MBA (IIM Lucknow) · AI × Bio × Business
 
@@ -31,8 +31,8 @@ BSc Zoology (BHU) → Tech MBA (IIM Lucknow) → Big Tech (Google / Microsoft)
 
 ## Contact
 
-- LinkedIn: [your-linkedin]
-- Email: [your-email]
+- LinkedIn: coming soon.
+- Email: sonitiwari58748@gmail.com
 
 ---
 *Last updated: Dec 2026*   
